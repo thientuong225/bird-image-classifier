@@ -1,0 +1,138 @@
+{
+  "photos": {
+    "raw": 1500,
+    "no_bird": 66,
+    "bird_under_80px": 102,
+    "kept": 1283,
+    "train": 915,
+    "val": 184,
+    "test": 184
+  },
+  "epoch_kept": 15,
+  "epochs": 15,
+  "comparison": [
+    {
+      "Model": "Old model, full photos",
+      "Correct": "66 / 184",
+      "Accuracy": "35.9%",
+      "95% range": "29% to 43%",
+      "Macro F1": 0.337
+    },
+    {
+      "Model": "Old model, cropped photos",
+      "Correct": "75 / 184",
+      "Accuracy": "40.8%",
+      "95% range": "34% to 48%",
+      "Macro F1": 0.363
+    },
+    {
+      "Model": "New model, cropped photos",
+      "Correct": "168 / 184",
+      "Accuracy": "91.3%",
+      "95% range": "86% to 95%",
+      "Macro F1": 0.913
+    }
+  ],
+  "report": {
+    "bo_nong": {
+      "precision": 0.8181818181818182,
+      "recall": 1.0,
+      "f1-score": 0.9,
+      "support": 18.0
+    },
+    "boi_ca": {
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1-score": 0.967741935483871,
+      "support": 16.0
+    },
+    "chao_mao": {
+      "precision": 0.9,
+      "recall": 0.9473684210526315,
+      "f1-score": 0.9230769230769231,
+      "support": 19.0
+    },
+    "chim_en": {
+      "precision": 0.8235294117647058,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.8,
+      "support": 18.0
+    },
+    "chim_go_kien": {
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1-score": 0.972972972972973,
+      "support": 18.0
+    },
+    "chim_sao": {
+      "precision": 0.8421052631578947,
+      "recall": 0.8421052631578947,
+      "f1-score": 0.8421052631578947,
+      "support": 19.0
+    },
+    "chim_se": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "dieu_hau": {
+      "precision": 0.9473684210526315,
+      "recall": 0.9473684210526315,
+      "f1-score": 0.9473684210526315,
+      "support": 19.0
+    },
+    "mong_bien": {
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1-score": 0.95,
+      "support": 20.0
+    },
+    "qua": {
+      "precision": 0.9333333333333333,
+      "recall": 0.7368421052631579,
+      "f1-score": 0.8235294117647058,
+      "support": 19.0
+    },
+    "accuracy": 0.9130434782608695,
+    "macro avg": {
+      "precision": 0.9161886668543016,
+      "recall": 0.9138961988304093,
+      "f1-score": 0.9126794927509,
+      "support": 184.0
+    },
+    "weighted avg": {
+      "precision": 0.9154172122354247,
+      "recall": 0.9130434782608695,
+      "f1-score": 0.9118636132785132,
+      "support": 184.0
+    }
+  },
+  "recall_old_cropped": {
+    "qua": 52.63157894736842,
+    "chim_en": 44.44444444444444,
+    "chim_sao": 0.0,
+    "boi_ca": 12.5,
+    "dieu_hau": 0.0,
+    "chao_mao": 36.84210526315789,
+    "mong_bien": 85.0,
+    "bo_nong": 83.33333333333334,
+    "chim_se": 44.44444444444444,
+    "chim_go_kien": 44.44444444444444
+  },
+  "sample_photo": {
+    "old": [
+      "chim_en",
+      0.48846951127052307
+    ],
+    "new": [
+      "boi_ca",
+      0.9978390336036682
+    ]
+  },
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "tensorflow": "2.22.0",
+    "gpu": "Tesla T4"
+  }
+}
